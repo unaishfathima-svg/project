@@ -1,0 +1,21 @@
+
+K-MEANS PROJECT REPORT
+
+1. DATA GENERATION:
+Generated 500 synthetic data points using three multivariate Gaussian distributions.
+They represent 3 natural clusters.
+
+2. K SELECTION USING ELBOW METHOD:
+Calculated inertia for K = 2 to 10.
+Optimal K chosen where the drop slows down ("elbow").
+
+3. SILHOUETTE SCORE:
+Measured clustering quality using silhouette coefficient.
+Higher score indicates better separation.
+
+4. FINAL IMPLEMENTATION:
+Ran K-Means using the optimal K.
+Clusters were plotted using Matplotlib.
+
+Conclusion:
+The model successfully recovered the intended structure of 3 natural clusters.
